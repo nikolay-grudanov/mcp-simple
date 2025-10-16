@@ -16,3 +16,11 @@ wheels/
 
 # vscode
 .vscode/**
+
+# uv
+uv.lock
+.python-version
+
+# Environment
+.env
+.env.local
